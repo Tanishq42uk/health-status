@@ -1,1 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Healthcare Status</title>
 
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f7f9;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .card {
+      background: white;
+      max-width: 450px;
+      margin: auto;
+      padding: 35px;
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    .loader {
+      font-size: 20px;
+      margin: 30px 0;
+    }
+
+    #message {
+      display: none;
+    }
+
+    h1 {
+      font-size: 30px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <div id="loading">
+    <h2>🏥 Healthcare Professional Tracking</h2>
+    <p>Your request has been received.</p>
+    <div class="loader">Retrieving appointment status...</div>
+    <p>Please wait.</p>
+  </div>
+
+  <div id="message">
+    <h3>⚠️ IMPORTANT HEALTH UPDATE</h3>
+
+    <h1>TAKE YOUR MEDS 💊😤</h1>
+
+    <p>Drink some water, get some rest,<br>
+    and stop being stubborn.</p>
+
+    <h3>— Your Well Wisher ❤️</h3>
+  </div>
+
+</div>
+
+<script>
+  setTimeout(function () {
+    document.getElementById("loading").style.display = "none";
+    document.getElementById("message").style.display = "block";
+  }, 3000);
+</script>
+
+</body>
+  </html>
